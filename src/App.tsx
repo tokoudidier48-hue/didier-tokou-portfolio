@@ -98,7 +98,7 @@ const projects: Project[] = [
       'Sanctum',
     ],
     color: 'from-violet-500/20 to-blue-600/10',
-    demo: 'https://asin-ticketflow.vercel.app/login',
+    demo: 'https://asin-ticketflow.vercel.app',
     github: 'https://github.com/tokoudidier48-hue/asin-ticketflow',
   },
   {
