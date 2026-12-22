@@ -73,7 +73,7 @@ const projects: Project[] = [
       'Spatie Permission',
     ],
     color: 'from-cyan-500/20 to-blue-600/10',
-    demo: 'https://edubenin-6c9qvxel0-dev-benin.vercel.app/connexion',
+    demo: 'https://edubenin-eight.vercel.app/connexion',
     github: 'https://github.com/tokoudidier48-hue/EduBenin',
   },
   {
