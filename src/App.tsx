@@ -16,6 +16,7 @@ interface Project {
   demo?: string
   github?: string
   accounts?: { role: string; email: string; password: string; description: string }[]
+  accountsDescription?: string
 }
 
 interface Skill { name: string; icon: LucideIcon; tools: string }
@@ -46,6 +47,21 @@ const projects: Project[] = [
     color: 'from-cyan-500/20 to-blue-600/10',
     demo: 'https://edu-benin-delta.vercel.app',
     github: 'https://github.com/tokoudidier48-hue/EduBenin',
+    accountsDescription: 'Comptes de démonstration EduBénin : connectez-vous avec le profil Directeur pour découvrir la gestion de l’établissement, puis avec le profil Enseignant pour consulter les fonctionnalités accessibles à un enseignant.',
+    accounts: [
+      {
+        role: 'Directeur d’école',
+        email: 'tekebariba@gmail.com',
+        password: 'Sonon48@',
+        description: 'Compte de démonstration permettant d’explorer l’espace Directeur et les fonctionnalités de gestion de l’établissement.',
+      },
+      {
+        role: 'Enseignant',
+        email: 'tori@gmail.com',
+        password: 'Sonon48@',
+        description: 'Compte de démonstration permettant d’explorer l’espace Enseignant et les fonctionnalités pédagogiques accessibles à ce rôle.',
+      },
+    ],
   },
   {
     number: '02',
@@ -66,6 +82,7 @@ const projects: Project[] = [
     color: 'from-violet-500/20 to-blue-600/10',
     demo: 'https://asin-ticketflow.vercel.app',
     github: 'https://github.com/tokoudidier48-hue/asin-ticketflow',
+    accountsDescription: 'Essai ASIN TicketFlow : créez un ticket avec le compte Employé, déconnectez-vous, puis traitez-le avec le compte Technicien. N’entrez aucune donnée personnelle. Le premier chargement peut prendre une minute.',
     accounts: [
       {
         role: 'Employé',
@@ -479,8 +496,7 @@ function App() {
                         <div className="mb-6 rounded-xl border border-cyan-400/30 bg-cyan-400/5 p-4 text-sm">
                           <h4 className="mb-2 font-semibold text-white">Comptes de démonstration</h4>
                           <p className="text-xs leading-5 text-slate-400">
-                            Essai : créez un ticket avec l’employé, déconnectez-vous, puis traitez-le avec le technicien.
-                            N’entrez aucune donnée personnelle. Le premier chargement peut prendre une minute.
+                            {project.accountsDescription ?? 'Utilisez ces identifiants pour découvrir les fonctionnalités accessibles à chaque profil. N’entrez aucune donnée personnelle.'}
                           </p>
                           {project.accounts.map((account) => (
                             <div key={account.role} className="mt-3 border-t border-white/10 pt-3">
