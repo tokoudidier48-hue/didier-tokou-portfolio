@@ -171,10 +171,11 @@ const socials = [
 ]
 
 const about = [
-  'Je suis Didier TOKOU, développeur Full-Stack titulaire d’une Licence professionnelle en Génie Électrique et Informatique, option Informatique et Télécommunications, obtenue à l’INSTI de l’UNSTIM à Lokossa.',
-  'Mon domaine de prédilection est le développement backend. Je travaille notamment avec Python, Django, PHP, Laravel et les API REST. Je possède également des compétences en développement frontend et mobile avec React, Angular, Vue.js, TypeScript et Flutter.',
-  'Je m’intéresse aussi à l’intelligence artificielle, au traitement du langage naturel et aux modèles de langage. À travers mes projets personnels et mes stages, je cherche à transformer des besoins concrets en solutions numériques utiles, maintenables et évolutives.',
-  'Mon ambition est de continuer à progresser au contact d’équipes techniques expérimentées et de contribuer à des projets innovants ayant un impact réel.',
+  "Je suis Didier TOKOU, développeur Full-Stack titulaire d’une Licence professionnelle en Génie Électrique et Informatique, option Informatique et Télécommunications, obtenue à l’INSTI de l’UNSTIM à Lokossa.",
+  "Je développe des applications web de bout en bout. Côté frontend, je construis des interfaces claires et adaptées aux différents écrans avec Angular, React, Vue.js et TypeScript. Côté backend, je conçois des API REST et la logique métier avec Laravel et Django.",
+  "Mes projets le montrent concrètement : ASIN TicketFlow associe une interface Angular à une API Laravel, EduBénin repose sur Vue.js et Laravel, et ce portfolio est réalisé avec React. J'ai aussi quelques Notifications sur le mobile avec Flutter.",
+  "Je m’intéresse également à l’intelligence artificielle, au traitement du langage naturel et aux modèles de langage.",
+  "Mon ambition est de continuer à progresser au contact d’équipes techniques expérimentées et de contribuer à des projets innovants ayant un impact réel.",
 ]
 
 const code = [
