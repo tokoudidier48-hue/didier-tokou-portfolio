@@ -44,7 +44,7 @@ const projects: Project[] = [
     ],
     technologies: ['Laravel', 'Vue.js', 'TypeScript', 'PostgreSQL', 'Sanctum', 'Spatie Permission'],
     color: 'from-cyan-500/20 to-blue-600/10',
-    demo: 'https://edubenin-eight.vercel.app/connexion',
+    demo: 'https://edu-benin-delta.vercel.app',
     github: 'https://github.com/tokoudidier48-hue/EduBenin',
   },
   {
